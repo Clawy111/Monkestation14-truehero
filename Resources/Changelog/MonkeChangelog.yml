@@ -209,5 +209,12 @@
   id: 25
   time: '2026-11-29T04:19:01Z'
   url: https://github.com/Monkestation/Monkestation14/pull/24
+- author: asterisksoda, Blumbee
+  changes:
+  - message: The Amber alert sound is now a different sound.
+    type: Tweak
+  id: 26
+  time: '2026-11-29T04:19:12Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/36
 Name: Monkelog
 Order: -2
