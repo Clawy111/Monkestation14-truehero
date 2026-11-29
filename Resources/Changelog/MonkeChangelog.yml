@@ -282,5 +282,14 @@
   id: 31
   time: '2026-11-21T14:26:28Z'
   url: https://github.com/Monkestation/Monkestation14/pull/13
+- author: RadsammyT
+  changes:
+  - message: Salvage have been given their own pinpointers. They can be found in their
+      respective salvage lockers. They only lock onto an individual salvage ID, are
+      used for search-and-rescue operations, and reports on movement inactivity.
+    type: Add
+  id: 32
+  time: '2026-11-21T00:39:53Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/4
 Name: Monkelog
 Order: -2
