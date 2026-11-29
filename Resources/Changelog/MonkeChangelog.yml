@@ -187,5 +187,12 @@
   id: 22
   time: '2026-11-23T04:38:07Z'
   url: https://github.com/Monkestation/Monkestation14/pull/19
+- author: Blumbee
+  changes:
+  - message: Cargo, Service and Engineering lathes now properly alert to new research.
+    type: Tweak
+  id: 23
+  time: '2026-11-29T04:19:57Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/43
 Name: Monkelog
 Order: -2
