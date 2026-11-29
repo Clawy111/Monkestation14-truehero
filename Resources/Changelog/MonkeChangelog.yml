@@ -291,5 +291,13 @@
   id: 32
   time: '2026-11-21T00:39:53Z'
   url: https://github.com/Monkestation/Monkestation14/pull/4
+- author: Blumbee, Alkheemist
+  changes:
+  - message: Thanks to the latest in NT technologies, Plasmaman can now wear select
+      hats atop their helmets.
+    type: Add
+  id: 33
+  time: '2026-11-21T00:39:27Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/2
 Name: Monkelog
 Order: -2
