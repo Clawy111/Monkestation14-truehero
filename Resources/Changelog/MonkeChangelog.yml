@@ -216,5 +216,24 @@
   id: 26
   time: '2026-11-29T04:19:12Z'
   url: https://github.com/Monkestation/Monkestation14/pull/36
+- author: iamlcarus, Jerulean, Thesia000, Petraea, Duuckie
+  changes:
+  - message: Cadets no longer start with an MK58 magazine.
+    type: Fix
+  - message: Positronic brains are no longer deleted by maxing out organ damage.
+    type: Fix
+  - message: Surgery to repair destroyed positronic brains.
+    type: Add
+  - message: Arachnid now only have one organ of each type
+    type: Fix
+  - message: Fixed incorrect name of Super Salvage Equipment research
+    type: Fix
+  - message: Energy guns can now melee again.
+    type: Fix
+  - message: The energy shotgun now self-recharges again.
+    type: Fix
+  id: 27
+  time: '2026-11-24T23:29:54Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/23
 Name: Monkelog
 Order: -2
