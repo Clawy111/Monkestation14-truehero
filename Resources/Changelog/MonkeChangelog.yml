@@ -257,5 +257,13 @@
   id: 28
   time: '2026-11-29T04:19:26Z'
   url: https://github.com/Monkestation/Monkestation14/pull/38
+- author: DuskTheSnep
+  changes:
+  - message: Resprited the handheld crew monitor, syndicate crew monitor, and BSO's
+      command monitor.
+    type: Tweak
+  id: 29
+  time: '2026-11-29T04:19:36Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/40
 Name: Monkelog
 Order: -2
