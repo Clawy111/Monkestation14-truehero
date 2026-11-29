@@ -194,5 +194,12 @@
   id: 23
   time: '2026-11-29T04:19:57Z'
   url: https://github.com/Monkestation/Monkestation14/pull/43
+- author: DuskTheSnep
+  changes:
+  - message: Resprited the EMT and Medical belts.
+    type: Tweak
+  id: 24
+  time: '2026-11-29T04:20:25Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/42
 Name: Monkelog
 Order: -2
