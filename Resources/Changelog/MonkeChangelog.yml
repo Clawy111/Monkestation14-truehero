@@ -272,5 +272,15 @@
   id: 30
   time: '2026-11-29T04:19:46Z'
   url: https://github.com/Monkestation/Monkestation14/pull/41
+- author: NikVolkov, JustAdler
+  changes:
+  - message: Command, Security, AI, CentCom, and some antag headsets now chime when
+      transmitting over the radio. Pay attention!
+    type: Add
+  - message: Audio settings includes a radio chimes mute toggle.
+    type: Add
+  id: 31
+  time: '2026-11-21T14:26:28Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/13
 Name: Monkelog
 Order: -2
