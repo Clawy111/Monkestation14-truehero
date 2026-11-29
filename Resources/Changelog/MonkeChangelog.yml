@@ -201,5 +201,13 @@
   id: 24
   time: '2026-11-29T04:20:25Z'
   url: https://github.com/Monkestation/Monkestation14/pull/42
+- author: Natch, Blumbee, adamsogm
+  changes:
+  - message: Jobs can now be given a cosmetic alternate title in the character editor.
+      It shows on your ID, PDA, the crew manifest and your arrival announcement.
+    type: Add
+  id: 25
+  time: '2026-11-29T04:19:01Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/24
 Name: Monkelog
 Order: -2
