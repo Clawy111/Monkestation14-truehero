@@ -4,8 +4,8 @@ meta:
   engineVersion: 293.0.4
   forkId: ""
   forkVersion: ""
-  time: 12/10/2026 11:34:31
-  entityCount: 12226
+  time: 12/10/2026 12:26:04
+  entityCount: 12238
 maps:
 - 1
 grids:
@@ -55,6 +55,7 @@ tilemap:
   119: FloorWoodTile
   120: Lattice
   121: Plating
+  2: PlatingRCD
 entities:
 - proto: ""
   entities:
@@ -132,7 +133,7 @@ entities:
           version: 7
         1,1:
           ind: 1,1
-          tiles: aAAAAAAAAHkAAAAAAABZAAAAAAEAWQAAAAADAFkAAAAAAgBZAAAAAAAAWQAAAAAAAFkAAAAAAQBZAAAAAAEAZAAAAAAAAHYAAAAAAAB2AAAAAAAAdgAAAAAAAHYAAAAAAAB5AAAAAAAAeQAAAAAAAB0AAAAAAAAdAAAAAAAAWQAAAAAAAFkAAAAAAABZAAAAAAEAWQAAAAADAFkAAAAAAgBZAAAAAAMAWQAAAAAAAGQAAAAAAAB2AAAAAAAAdgAAAAAAAHYAAAAAAAB2AAAAAAAAeQAAAAAAAHkAAAAAAAAdAAAAAAAAeQAAAAAAAB0AAAAAAAB5AAAAAAAAWQAAAAAAAFkAAAAAAQBZAAAAAAMAeQAAAAAAAHkAAAAAAAB5AAAAAAAAeQAAAAAAAHkAAAAAAAB5AAAAAAAAeQAAAAAAAHkAAAAAAAB5AAAAAAAAHQAAAAAAAB0AAAAAAAAdAAAAAAAAeQAAAAAAAFkAAAAAAABZAAAAAAEAWQAAAAACAHkAAAAAAAB4AAAAAAAAeAAAAAAAAHgAAAAAAAB4AAAAAAAAeAAAAAAAAHkAAAAAAAB5AAAAAAAAeQAAAAAAAB0AAAAAAAAdAAAAAAAAHQAAAAAAAHkAAAAAAABZAAAAAAAAWQAAAAACAFkAAAAAAwB5AAAAAAAAeAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHgAAAAAAAB5AAAAAAAAeQAAAAAAAHkAAAAAAAAdAAAAAAAAHQAAAAAAAB0AAAAAAAB5AAAAAAAAWQAAAAACAFkAAAAAAgBZAAAAAAIAeQAAAAAAAHgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB4AAAAAAAAeQAAAAAAAHkAAAAAAAB5AAAAAAAAeQAAAAAAAHkAAAAAAAB5AAAAAAAAeQAAAAAAAFkAAAAAAQBZAAAAAAMAWQAAAAACAHkAAAAAAAB4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAeAAAAAAAAHkAAAAAAAB5AAAAAAAAeQAAAAAAAAAAAAAAAAAAAAAAAAAAeAAAAAAAAHkAAAAAAABZAAAAAAAAWQAAAAAAAFkAAAAAAQB5AAAAAAAAeAAAAAAAAHgAAAAAAAB4AAAAAAAAeAAAAAAAAHgAAAAAAAB5AAAAAAAAeQAAAAAAAHkAAAAAAAAAAAAAAAAAAAAAAAAAAHgAAAAAAAB5AAAAAAAAWQAAAAADAFkAAAAAAQBZAAAAAAMAeQAAAAAAAHgAAAAAAAAAAAAAAAAAAAAAAAAAAHgAAAAAAAAAAAAAAAAAeQAAAAAAAHkAAAAAAAB5AAAAAAAAAAAAAAAAAAAAAAAAAAB5AAAAAAAAeQAAAAAAAFkAAAAAAQBZAAAAAAAAWQAAAAABAHkAAAAAAAB5AAAAAAAAeAAAAAAAAHgAAAAAAAB4AAAAAAAAAAAAAAAAAAAAAAAAAAB4AAAAAAAAeAAAAAAAAAAAAAAAAAAAAAAAAAAAeQAAAAAAAHkAAAAAAAB5AAAAAAAAeQAAAAAAAHkAAAAAAAB5AAAAAAAAeQAAAAAAAAAAAAAAAAAAAAAAAAAAeAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHkAAAAAAAB5AAAAAAAAeQAAAAAAAHkAAAAAAAB5AAAAAAAAeQAAAAAAAHkAAAAAAAAAAAAAAAAAAAAAAAAAAHgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB5AAAAAAAAeQAAAAAAAHkAAAAAAAB5AAAAAAAAeQAAAAAAAHkAAAAAAAB5AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==
+          tiles: aAAAAAAAAHkAAAAAAABZAAAAAAEAWQAAAAADAFkAAAAAAgBZAAAAAAAAWQAAAAAAAFkAAAAAAQBZAAAAAAEAZAAAAAAAAHYAAAAAAAB2AAAAAAAAdgAAAAAAAHYAAAAAAAB5AAAAAAAAeQAAAAAAAB0AAAAAAAAdAAAAAAAAWQAAAAAAAFkAAAAAAABZAAAAAAEAWQAAAAADAFkAAAAAAgBZAAAAAAMAWQAAAAAAAGQAAAAAAAB2AAAAAAAAdgAAAAAAAHYAAAAAAAB2AAAAAAAAeQAAAAAAAHkAAAAAAAAdAAAAAAAAeQAAAAAAAB0AAAAAAAB5AAAAAAAAWQAAAAAAAFkAAAAAAQBZAAAAAAMAeQAAAAAAAAIAAAAAAAB5AAAAAAAAeQAAAAAAAHkAAAAAAAB5AAAAAAAAeQAAAAAAAHkAAAAAAAB5AAAAAAAAHQAAAAAAAB0AAAAAAAAdAAAAAAAAeQAAAAAAAFkAAAAAAABZAAAAAAEAWQAAAAACAHkAAAAAAAACAAAAAAAAAgAAAAAAAHgAAAAAAAB4AAAAAAAAeAAAAAAAAHkAAAAAAAB5AAAAAAAAeQAAAAAAAB0AAAAAAAAdAAAAAAAAHQAAAAAAAHkAAAAAAABZAAAAAAAAWQAAAAACAFkAAAAAAwB5AAAAAAAAAgAAAAAAAAIAAAAAAAAAAAAAAAAAAAAAAAAAAHgAAAAAAAB5AAAAAAAAeQAAAAAAAHkAAAAAAAAdAAAAAAAAHQAAAAAAAB0AAAAAAAB5AAAAAAAAWQAAAAACAFkAAAAAAgBZAAAAAAIAeQAAAAAAAAIAAAAAAAACAAAAAAAAAAAAAAAAAAAAAAAAAAB4AAAAAAAAeQAAAAAAAHkAAAAAAAB5AAAAAAAAeQAAAAAAAHkAAAAAAAB5AAAAAAAAeQAAAAAAAFkAAAAAAQBZAAAAAAMAWQAAAAACAHkAAAAAAAB4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAeAAAAAAAAHkAAAAAAAB5AAAAAAAAeQAAAAAAAAAAAAAAAAAAAAAAAAAAeAAAAAAAAHkAAAAAAABZAAAAAAAAWQAAAAAAAFkAAAAAAQB5AAAAAAAAeAAAAAAAAHgAAAAAAAB4AAAAAAAAeAAAAAAAAHgAAAAAAAB5AAAAAAAAeQAAAAAAAHkAAAAAAAAAAAAAAAAAAAAAAAAAAHgAAAAAAAB5AAAAAAAAWQAAAAADAFkAAAAAAQBZAAAAAAMAeQAAAAAAAHgAAAAAAAAAAAAAAAAAAAAAAAAAAHgAAAAAAAAAAAAAAAAAeQAAAAAAAHkAAAAAAAB5AAAAAAAAAAAAAAAAAAAAAAAAAAB5AAAAAAAAeQAAAAAAAFkAAAAAAQBZAAAAAAAAWQAAAAABAHkAAAAAAAB5AAAAAAAAeAAAAAAAAHgAAAAAAAB4AAAAAAAAAAAAAAAAAAAAAAAAAAB4AAAAAAAAeAAAAAAAAAAAAAAAAAAAAAAAAAAAeQAAAAAAAHkAAAAAAAB5AAAAAAAAeQAAAAAAAHkAAAAAAAB5AAAAAAAAeQAAAAAAAAAAAAAAAAAAAAAAAAAAeAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHkAAAAAAAB5AAAAAAAAeQAAAAAAAHkAAAAAAAB5AAAAAAAAeQAAAAAAAHkAAAAAAAAAAAAAAAAAAAAAAAAAAHgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB5AAAAAAAAeQAAAAAAAHkAAAAAAAB5AAAAAAAAeQAAAAAAAHkAAAAAAAB5AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==
           version: 7
         0,2:
           ind: 0,2
@@ -280,11 +281,11 @@ entities:
           immutable: True
         - temperature: 293.15
           volume: 2500
-          moles: {}
-        - temperature: 293.15
-          volume: 2500
           moles:
             Nitrogen: 6666.982
+        - temperature: 293.15
+          volume: 2500
+          moles: {}
         - temperature: 293.15
           volume: 2500
           moles:
@@ -856,7 +857,7 @@ entities:
             2: 57344
           8,5:
             0: 4368
-            4: 17472
+            3: 17472
           8,6:
             2: 34832
           1,9:
@@ -897,10 +898,10 @@ entities:
             0: 53759
           11,2:
             0: 4319
-            3: 49152
+            4: 49152
           11,3:
             0: 61457
-            3: 204
+            4: 204
           11,-1:
             0: 30583
           11,4:
@@ -912,9 +913,9 @@ entities:
             0: 28791
           12,2:
             0: 119
-            3: 28672
+            4: 28672
           12,3:
-            3: 119
+            4: 119
             0: 61440
           12,-1:
             0: 29311
@@ -1333,16 +1334,16 @@ entities:
             2: 240
           9,5:
             5: 4368
-            3: 17472
+            4: 17472
           9,6:
             2: 7952
           10,5:
-            3: 4368
+            4: 4368
             6: 17472
           10,6:
             2: 3840
           11,5:
-            3: 21840
+            4: 21840
           11,6:
             2: 3856
           12,5:
@@ -4244,6 +4245,11 @@ entities:
       parent: 2
       rot: 3.141592653589793 rad
       pos: 15.5,16.5
+    - type: DeviceList
+      devices:
+      - 5015
+      - 4407
+      - 11805
     - type: Fixtures
       fixtures: {}
   - uid: 12140
@@ -4740,6 +4746,30 @@ entities:
       parent: 2
       rot: 1.5707963267948966 rad
       pos: 21.5,25.5
+  - uid: 11803
+    components:
+    - type: Transform
+      parent: 2
+      pos: 24.5,18.5
+    - type: DeviceLinkSink
+      invokeCounter: 1
+    - type: DeviceLinkSource
+      linkedPorts:
+        12232:
+        - - DoorStatus
+          - DoorBolt
+  - uid: 12232
+    components:
+    - type: Transform
+      parent: 2
+      pos: 24.5,21.5
+    - type: DeviceLinkSink
+      invokeCounter: 1
+    - type: DeviceLinkSource
+      linkedPorts:
+        11803:
+        - - DoorStatus
+          - DoorBolt
 - proto: AirlockExternalGlassEngineeringLocked
   entities:
   - uid: 113
@@ -6016,15 +6046,6 @@ entities:
       pos: 13.5,-23.5
     - type: Fixtures
       fixtures: {}
-  - uid: 306
-    components:
-    - type: MetaData
-      name: Salvage APC
-    - type: Transform
-      parent: 2
-      pos: 24.5,18.5
-    - type: Fixtures
-      fixtures: {}
   - uid: 307
     components:
     - type: MetaData
@@ -6224,6 +6245,14 @@ entities:
       pos: 28.5,2.5
     - type: Fixtures
       fixtures: {}
+  - uid: 12103
+    components:
+    - type: Transform
+      parent: 2
+      rot: 3.141592653589793 rad
+      pos: 18.5,14.5
+    - type: Fixtures
+      fixtures: {}
   - uid: 12139
     components:
     - type: Transform
@@ -6399,6 +6428,12 @@ entities:
       parent: 2
       rot: 3.141592653589793 rad
       pos: 28.5,7.5
+  - uid: 12238
+    components:
+    - type: Transform
+      parent: 2
+      rot: 3.141592653589793 rad
+      pos: 24.5,21.5
 - proto: AtmosDeviceFanTiny
   entities:
   - uid: 356
@@ -7582,6 +7617,11 @@ entities:
       pos: 11.5,-6.5
 - proto: CableApcExtension
   entities:
+  - uid: 306
+    components:
+    - type: Transform
+      parent: 2
+      pos: 18.5,14.5
   - uid: 513
     components:
     - type: Transform
@@ -11027,21 +11067,6 @@ entities:
     - type: Transform
       parent: 2
       pos: 21.5,13.5
-  - uid: 1254
-    components:
-    - type: Transform
-      parent: 2
-      pos: 20.5,13.5
-  - uid: 1255
-    components:
-    - type: Transform
-      parent: 2
-      pos: 19.5,13.5
-  - uid: 1256
-    components:
-    - type: Transform
-      parent: 2
-      pos: 18.5,13.5
   - uid: 1257
     components:
     - type: Transform
@@ -11566,7 +11591,7 @@ entities:
     components:
     - type: Transform
       parent: 2
-      pos: 24.5,18.5
+      pos: 18.5,15.5
   - uid: 1362
     components:
     - type: Transform
@@ -16342,6 +16367,31 @@ entities:
     - type: Transform
       parent: 2
       pos: -7.5,-35.5
+  - uid: 12233
+    components:
+    - type: Transform
+      parent: 2
+      pos: 24.5,18.5
+  - uid: 12234
+    components:
+    - type: Transform
+      parent: 2
+      pos: 24.5,19.5
+  - uid: 12235
+    components:
+    - type: Transform
+      parent: 2
+      pos: 24.5,20.5
+  - uid: 12236
+    components:
+    - type: Transform
+      parent: 2
+      pos: 18.5,19.5
+  - uid: 12237
+    components:
+    - type: Transform
+      parent: 2
+      pos: 24.5,21.5
 - proto: CableApcStack
   entities:
   - uid: 2292
@@ -21143,11 +21193,6 @@ entities:
     - type: Transform
       parent: 2
       pos: 43.5,5.5
-  - uid: 3209
-    components:
-    - type: Transform
-      parent: 2
-      pos: 24.5,18.5
   - uid: 3210
     components:
     - type: Transform
@@ -23423,6 +23468,11 @@ entities:
     - type: Transform
       parent: 2
       pos: -3.5,-33.5
+  - uid: 12231
+    components:
+    - type: Transform
+      parent: 2
+      pos: 18.5,14.5
 - proto: CableMVStack
   entities:
   - uid: 3616
@@ -29380,13 +29430,22 @@ entities:
       parent: 2
       rot: -1.5707963267948966 rad
       pos: -12.5,38.5
-- proto: ComputerSalvageJobBoard
+- proto: ComputerSalvageExpedition
   entities:
-  - uid: 12103
+  - uid: 8260
     components:
     - type: Transform
       parent: 2
-      pos: 24.5,17.5
+      rot: 1.5707963267948966 rad
+      pos: 15.5,19.5
+- proto: ComputerSalvageJobBoard
+  entities:
+  - uid: 11807
+    components:
+    - type: Transform
+      parent: 2
+      rot: 1.5707963267948966 rad
+      pos: 15.5,18.5
 - proto: ComputerScienceXenobiologyBounty
   entities:
   - uid: 12135
@@ -34628,6 +34687,14 @@ entities:
       deviceLists:
       - 37
       - 36
+  - uid: 11805
+    components:
+    - type: Transform
+      parent: 2
+      pos: 17.5,17.5
+    - type: DeviceNetwork
+      deviceLists:
+      - 4146
 - proto: FirelockEdge
   entities:
   - uid: 2258
@@ -35294,7 +35361,7 @@ entities:
       pos: 40.5,-12.5
     - type: Door
       state: Closing
-      secondsUntilStateChange: -5424.659
+      secondsUntilStateChange: -5755.699
   - uid: 5654
     components:
     - type: Transform
@@ -46560,6 +46627,9 @@ entities:
     - type: Transform
       parent: 2
       pos: 18.5,19.5
+    - type: DeviceNetwork
+      deviceLists:
+      - 4146
     - type: AtmosPipeColor
       color: '#990000FF'
   - uid: 5015
@@ -46567,6 +46637,9 @@ entities:
     - type: Transform
       parent: 2
       pos: 15.5,17.5
+    - type: DeviceNetwork
+      deviceLists:
+      - 4146
     - type: AtmosPipeColor
       color: '#0055CCFF'
   - uid: 7129
@@ -47300,6 +47373,11 @@ entities:
       parent: 2
       rot: 3.141592653589793 rad
       pos: 25.5,7.5
+  - uid: 3209
+    components:
+    - type: Transform
+      parent: 2
+      pos: 25.5,19.5
   - uid: 3779
     components:
     - type: Transform
@@ -57811,6 +57889,11 @@ entities:
     - type: Transform
       parent: 2
       pos: 16.5,22.5
+  - uid: 1256
+    components:
+    - type: Transform
+      parent: 2
+      pos: 25.5,19.5
   - uid: 3582
     components:
     - type: Transform
@@ -66498,6 +66581,11 @@ entities:
     - type: Transform
       parent: 2
       pos: 37.5,11.5
+  - uid: 11804
+    components:
+    - type: Transform
+      parent: 2
+      pos: 15.5,17.5
 - proto: VendingMachineTheater
   entities:
   - uid: 10135
@@ -66613,6 +66701,16 @@ entities:
       parent: 2
       rot: 3.141592653589793 rad
       pos: 32.5,11.5
+  - uid: 1254
+    components:
+    - type: Transform
+      parent: 2
+      pos: 25.5,21.5
+  - uid: 1255
+    components:
+    - type: Transform
+      parent: 2
+      pos: 25.5,20.5
   - uid: 1597
     components:
     - type: Transform
@@ -66808,12 +66906,6 @@ entities:
     - type: Transform
       parent: 2
       pos: 16.5,13.5
-  - uid: 8260
-    components:
-    - type: Transform
-      parent: 2
-      rot: 3.141592653589793 rad
-      pos: 24.5,18.5
   - uid: 8290
     components:
     - type: Transform

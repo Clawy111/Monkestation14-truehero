@@ -58,7 +58,8 @@
             Brigmedic: [ 1, 1 ]
             #supply
             Quartermaster: [ 1, 1 ]
-            SalvageSpecialist: [ 1, 3 ]
+            SalvageSpecialist: [ 1, 2 ]
+            ShaftMiner: [ 1, 2 ]
             CargoTechnician: [ 2, 2 ]
             #civillian
             Passenger: [ -1, -1 ]
